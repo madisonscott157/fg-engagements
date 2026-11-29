@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-29T07:50:49.836Z",
+  "lastUpdate": "2026-11-29T07:56:39.947Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -21,7 +21,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1261",
-      "lastUpdate": 1795935672177
+      "lastUpdate": 1795938981529
     },
     {
       "horse": "Idonotwant F 2 A.",
@@ -31,7 +31,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1245",
-      "lastUpdate": 1795935672177
+      "lastUpdate": 1795938981529
     }
   ],
   "results": [
