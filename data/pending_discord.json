@@ -1,23 +1,6 @@
 {
-  "partants": {
-    "idonotwant usa f.ps. 2 a. | 01/12/2026 | deauville | grand chesnay | 1.900": {
-      "horse": "IDONOTWANT USA F.PS. 2 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Tjluc3RjdG5jdVRQOU56QTFQZVZPUT09",
-      "date": "01/12/2026",
-      "postTime": {
-        "hour": 16,
-        "minute": 32,
-        "formatted": "16h32"
-      },
-      "track": "DEAUVILLE",
-      "race": "GRAND CHESNAY",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/T05XSi9TOHo5VVM1U05BaldWMWVhUT09",
-      "cat": "(Inédits)",
-      "dist": "1.900",
-      "statut": "DP-P/1245"
-    }
-  },
+  "partants": {},
   "newEngagements": {},
   "statusUpdates": {},
-  "lastPosted": "2026-11-29T09:51:08.893Z"
+  "lastPosted": "2026-11-30T09:51:27.002Z"
 }
