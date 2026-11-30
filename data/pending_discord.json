@@ -1,6 +1,19 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {},
+  "statusUpdates": {
+    "le ham m.ps. 2 a. | 08/12/2026 | chantilly | rond chene | 1.900": {
+      "horse": "LE HAM M.PS. 2 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09",
+      "date": "08/12/2026",
+      "track": "CHANTILLY",
+      "race": "ROND CHENE",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/WlNhVnVGMmlJbEVENlBGREovd2dTQT09",
+      "cat": "(Maiden)",
+      "dist": "1.900",
+      "statut": "VA-P/1275",
+      "oldStatut": "-P/1275"
+    }
+  },
   "lastPosted": "2026-11-30T09:51:27.002Z"
 }
