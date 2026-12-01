@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-01T10:05:59.054Z",
+  "lastUpdate": "2026-12-01T10:12:06.533Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -21,7 +21,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1275",
-      "lastUpdate": 1796116360757
+      "lastUpdate": 1796119883327
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -30,8 +30,8 @@
       "race": "cour princes",
       "distance": "1.900",
       "cat": "",
-      "status": "PB-P/1261",
-      "lastUpdate": 1796116360757
+      "status": "DP-P/1261",
+      "lastUpdate": 1796119883327
     },
     {
       "horse": "Idonotwant F 2 A.",
@@ -41,7 +41,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1245",
-      "lastUpdate": 1796116360757
+      "lastUpdate": 1796119883327
     }
   ],
   "results": [
