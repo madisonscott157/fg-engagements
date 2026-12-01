@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-01T15:51:01.149Z",
+  "lastUpdate": "2026-12-01T15:57:32.144Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -31,7 +31,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1275",
-      "lastUpdate": 1796136994349
+      "lastUpdate": 1796140626084
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -41,7 +41,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1261",
-      "lastUpdate": 1796136994349
+      "lastUpdate": 1796140626084
     },
     {
       "horse": "Idonotwant F 2 A.",
@@ -51,10 +51,22 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1245",
-      "lastUpdate": 1796136994349
+      "lastUpdate": 1796140626084
     }
   ],
   "results": [
+    {
+      "horse": "Idonotwant",
+      "date": "01/12/2026",
+      "track": "DEAUVILLE",
+      "race": "",
+      "distance": "1.900",
+      "position": "4",
+      "jockey": "A. LEMAITRE",
+      "gain": "0",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/T05XSi9TOHo5VVM1U05BaldWMWVhUT09",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/Tjluc3RjdG5jdVRQOU56QTFQZVZPUT09"
+    },
     {
       "horse": "Eclipseoftheheart",
       "date": "26/11/2026",
