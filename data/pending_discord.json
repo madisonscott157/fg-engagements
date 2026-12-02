@@ -1,6 +1,19 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {},
+  "statusUpdates": {
+    "lesson gb f.ps. 2 a. | 10/12/2026 | chantilly | de sandricourt | 1.600": {
+      "horse": "LESSON GB F.PS. 2 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/eUFHdHU4R2xXWHR4LzNpZDJ6N3gxQT09",
+      "date": "10/12/2026",
+      "track": "CHANTILLY",
+      "race": "DE SANDRICOURT",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dittaU9lMXU1OEw2bm5zczhpWXdaZz09",
+      "cat": "(Inédits)",
+      "dist": "1.600",
+      "statut": "VA-P/1284",
+      "oldStatut": "-P/1284"
+    }
+  },
   "lastPosted": "2026-12-02T10:26:50.921Z"
 }
