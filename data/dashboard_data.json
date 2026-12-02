@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-02T10:21:18.157Z",
+  "lastUpdate": "2026-12-02T10:27:12.691Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -24,6 +24,16 @@
   ],
   "engagements": [
     {
+      "horse": "Lesson F 2 A.",
+      "date": "10/12/2026",
+      "track": "chantilly",
+      "race": "de sandricourt",
+      "distance": "1.600",
+      "cat": "",
+      "status": "-P/1284",
+      "lastUpdate": 1796207180732
+    },
+    {
       "horse": "Le Ham M 2 A.",
       "date": "08/12/2026",
       "track": "chantilly",
@@ -31,7 +41,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1275",
-      "lastUpdate": 1796203585194
+      "lastUpdate": 1796207180732
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -41,7 +51,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1261",
-      "lastUpdate": 1796203585194
+      "lastUpdate": 1796207180732
     }
   ],
   "results": [
