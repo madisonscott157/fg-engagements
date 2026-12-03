@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-03T08:55:53.473Z",
+  "lastUpdate": "2026-12-03T09:01:49.203Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -31,7 +31,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "VA-P/1284",
-      "lastUpdate": 1796284868115
+      "lastUpdate": 1796288485689
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -41,7 +41,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1275",
-      "lastUpdate": 1796284868115
+      "lastUpdate": 1796288485689
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -51,7 +51,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1261",
-      "lastUpdate": 1796284868115
+      "lastUpdate": 1796288485689
     }
   ],
   "results": [
