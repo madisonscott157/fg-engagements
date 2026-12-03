@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-03T11:31:26.574Z",
+  "lastUpdate": "2026-12-03T11:37:01.611Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -31,7 +31,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "VA-P/1284",
-      "lastUpdate": 1796294246248
+      "lastUpdate": 1796297798339
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -41,7 +41,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1275",
-      "lastUpdate": 1796294246248
+      "lastUpdate": 1796297798339
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -51,10 +51,22 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1261",
-      "lastUpdate": 1796294246248
+      "lastUpdate": 1796297798339
     }
   ],
   "results": [
+    {
+      "horse": "Coco Vanille",
+      "date": "03/12/2026",
+      "track": "CHANTILLY",
+      "race": "",
+      "distance": "1.900",
+      "position": "10",
+      "jockey": "L. MABROUK",
+      "gain": "0",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/MTRReVdPcEF3MXVYN0dLK1MvTnc5Zz09",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/T3dJNW9VSFBHbVVWSXN4NFk4bWpEZz09"
+    },
     {
       "horse": "Idonotwant",
       "date": "01/12/2026",
