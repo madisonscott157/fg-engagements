@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-04T11:01:23.846Z",
+  "lastUpdate": "2026-12-04T11:06:53.351Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -31,7 +31,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "VA-P/1284",
-      "lastUpdate": 1796379055481
+      "lastUpdate": 1796382377735
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -40,8 +40,8 @@
       "race": "rond chene",
       "distance": "1.900",
       "cat": "",
-      "status": "VA-P/1275",
-      "lastUpdate": 1796379055481
+      "status": "PB-P/1275",
+      "lastUpdate": 1796382377735
     }
   ],
   "results": [
