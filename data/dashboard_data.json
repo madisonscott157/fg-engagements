@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-05T20:15:48.052Z",
+  "lastUpdate": "2026-12-05T20:18:11.830Z",
   "upcoming": [
     {
       "horse": "LE HAM M.PS. 2 a.",
@@ -21,7 +21,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "VA-P/1284",
-      "lastUpdate": 1796498481624
+      "lastUpdate": 1796501871573
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -31,7 +31,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1275",
-      "lastUpdate": 1796498481624
+      "lastUpdate": 1796501871573
     }
   ],
   "results": [
