@@ -1,25 +1,15 @@
 {
-  "lastUpdate": "2026-12-05T10:01:47.304Z",
+  "lastUpdate": "2026-12-05T10:06:14.367Z",
   "upcoming": [
     {
-      "horse": "IDONOTWANT USA F.PS. 2 a.",
-      "date": "01/12/2026",
-      "track": "DEAUVILLE",
-      "race": "GRAND CHESNAY",
-      "distance": "1.900",
-      "cat": "(Inédits)",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/T05XSi9TOHo5VVM1U05BaldWMWVhUT09",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Tjluc3RjdG5jdVRQOU56QTFQZVZPUT09"
-    },
-    {
-      "horse": "COCO VANILLE F.PS. 3 a.",
-      "date": "03/12/2026",
+      "horse": "LE HAM M.PS. 2 a.",
+      "date": "08/12/2026",
       "track": "CHANTILLY",
-      "race": "COUR PRINCES",
+      "race": "ROND CHENE",
       "distance": "1.900",
-      "cat": "(Classe 3)",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/MTRReVdPcEF3MXVYN0dLK1MvTnc5Zz09",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/T3dJNW9VSFBHbVVWSXN4NFk4bWpEZz09"
+      "cat": "(Maiden)",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/WlNhVnVGMmlJbEVENlBGREovd2dTQT09",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09"
     }
   ],
   "engagements": [
