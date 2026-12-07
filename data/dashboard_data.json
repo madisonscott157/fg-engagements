@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-07T10:46:09.216Z",
+  "lastUpdate": "2026-12-07T10:52:11.496Z",
   "upcoming": [
     {
       "horse": "LE HAM M.PS. 2 a.",
@@ -20,8 +20,8 @@
       "race": "piste lions",
       "distance": "1.600",
       "cat": "",
-      "status": "-P/1307",
-      "lastUpdate": 1796637084445
+      "status": "VA-P/1307",
+      "lastUpdate": 1796640675017
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -30,8 +30,8 @@
       "race": "ancien potager",
       "distance": "1.600",
       "cat": "",
-      "status": "-P/1308",
-      "lastUpdate": 1796637084445
+      "status": "VA-P/1308",
+      "lastUpdate": 1796640675017
     },
     {
       "horse": "Lesson F 2 A.",
@@ -40,8 +40,8 @@
       "race": "de sandricourt",
       "distance": "1.600",
       "cat": "",
-      "status": "VA-P/1284",
-      "lastUpdate": 1796637084445
+      "status": "ND-P/1284",
+      "lastUpdate": 1796640675017
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -51,7 +51,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "DP-P/1275",
-      "lastUpdate": 1796637084445
+      "lastUpdate": 1796640675017
     }
   ],
   "results": [
