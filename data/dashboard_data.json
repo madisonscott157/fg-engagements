@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-08T14:06:12.432Z",
+  "lastUpdate": "2026-12-08T14:12:06.057Z",
   "upcoming": [
     {
       "horse": "LE HAM M.PS. 2 a.",
@@ -65,6 +65,18 @@
     }
   ],
   "results": [
+    {
+      "horse": "Le Ham",
+      "date": "08/12/2026",
+      "track": "CHANTILLY",
+      "race": "",
+      "distance": "1.900",
+      "position": "1",
+      "jockey": "A. LEMAITRE",
+      "gain": "0",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/WlNhVnVGMmlJbEVENlBGREovd2dTQT09",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09"
+    },
     {
       "horse": "Coco Vanille",
       "date": "03/12/2026",
