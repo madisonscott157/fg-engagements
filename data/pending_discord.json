@@ -1,6 +1,19 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {},
+  "statusUpdates": {
+    "vatican m.ps. 3 a. | 16/12/2026 | pornichet | bois joli | 1.700": {
+      "horse": "VATICAN M.PS. 3 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/Ly9KU0czNEJFOFRKTklMbWxpMWpkdz09",
+      "date": "16/12/2026",
+      "track": "PORNICHET",
+      "race": "BOIS JOLI",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/WEtGMHYvdmpmRlV4VXBrbG9rUHFYUT09",
+      "cat": "(Maiden)",
+      "dist": "1.700",
+      "statut": "VA-P/6216",
+      "oldStatut": "-P/6216"
+    }
+  },
   "lastPosted": "2026-12-08T10:32:04.233Z"
 }
