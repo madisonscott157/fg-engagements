@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-10T11:35:53.049Z",
+  "lastUpdate": "2026-12-10T11:42:15.717Z",
   "upcoming": [
     {
       "horse": "LE HAM M.PS. 2 a.",
@@ -21,7 +21,7 @@
       "distance": "1.400",
       "cat": "",
       "status": "VA-P/1327",
-      "lastUpdate": 1796899264393
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Hottot H 3 A.",
@@ -31,7 +31,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1323",
-      "lastUpdate": 1796899264393
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Lesson F 2 A.",
@@ -41,7 +41,7 @@
       "distance": "1.300",
       "cat": "",
       "status": "VA-P/1325",
-      "lastUpdate": 1796899264393
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Vatican M 3 A.",
@@ -51,7 +51,7 @@
       "distance": "1.700",
       "cat": "",
       "status": "VA-P/6216",
-      "lastUpdate": 1796899264393
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Hottot H 3 A.",
@@ -60,8 +60,8 @@
       "race": "piste lions",
       "distance": "1.600",
       "cat": "",
-      "status": "VA-P/1307",
-      "lastUpdate": 1796899264393
+      "status": "PB-P/1307",
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -71,7 +71,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "NV-P/1308",
-      "lastUpdate": 1796899264393
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Lesson F 2 A.",
@@ -80,8 +80,8 @@
       "race": "jardin cascade",
       "distance": "1.600",
       "cat": "",
-      "status": "-P/1309(Sup.)",
-      "lastUpdate": 1796899264393
+      "status": "PB-P/1309(Sup.)",
+      "lastUpdate": 1796902881305
     },
     {
       "horse": "Lesson F 2 A.",
@@ -91,7 +91,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "ND-P/1284",
-      "lastUpdate": 1796899264393
+      "lastUpdate": 1796902881305
     }
   ],
   "results": [
