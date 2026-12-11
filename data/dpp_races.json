@@ -1,4 +1,24 @@
 {
-  "lastUpdate": "2026-12-11T08:51:00.742Z",
-  "races": []
+  "lastUpdate": "2026-12-11T09:46:17.610Z",
+  "races": [
+    {
+      "horse": "LESSON GB F.PS. 2 a. ... (Sup.)",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/eUFHdHU4R2xXWHR4LzNpZDJ6N3gxQT09",
+      "statut": "DP-P/1309(Sup.)",
+      "date": "14/12/2026",
+      "track": "CHANTILLY",
+      "race": "JARDIN CASCADE",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/L1l3RDhEalkvMGNaY0NiaVg3N3Z5Zz09",
+      "cat": "(Maiden)",
+      "purse": "27.400",
+      "disc": "P",
+      "dist": "1.600",
+      "owner": "CHR. HEAD (S)",
+      "postTime": {
+        "hour": 13,
+        "minute": 10,
+        "formatted": "13h10"
+      }
+    }
+  ]
 }
