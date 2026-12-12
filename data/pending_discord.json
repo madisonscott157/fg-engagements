@@ -1,5 +1,22 @@
 {
-  "partants": {},
+  "partants": {
+    "lesson gb f.ps. 2 a. ... (sup.) | 14/12/2026 | chantilly | jardin cascade | 1.600": {
+      "horse": "LESSON GB F.PS. 2 a. ... (Sup.)",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/eUFHdHU4R2xXWHR4LzNpZDJ6N3gxQT09",
+      "date": "14/12/2026",
+      "postTime": {
+        "hour": 13,
+        "minute": 10,
+        "formatted": "13h10"
+      },
+      "track": "CHANTILLY",
+      "race": "JARDIN CASCADE",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/L1l3RDhEalkvMGNaY0NiaVg3N3Z5Zz09",
+      "cat": "(Maiden)",
+      "dist": "1.600",
+      "statut": "DP-P/1309(Sup.)"
+    }
+  },
   "newEngagements": {},
   "statusUpdates": {},
   "lastPosted": "2026-12-11T11:46:20.954Z"
