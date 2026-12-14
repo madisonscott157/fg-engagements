@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-14T10:41:15.639Z",
+  "lastUpdate": "2026-12-14T10:47:08.158Z",
   "upcoming": [
     {
       "horse": "LESSON GB F.PS. 2 a. ... (Sup.)",
@@ -30,8 +30,8 @@
       "race": "arette",
       "distance": "1.600",
       "cat": "",
-      "status": "-P/6364",
-      "lastUpdate": 1797241885201
+      "status": "VA-P/6364",
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Idonotwant F 2 A.",
@@ -40,8 +40,8 @@
       "race": "de bernadets",
       "distance": "2.000",
       "cat": "",
-      "status": "-P/6363",
-      "lastUpdate": 1797241885201
+      "status": "VA-P/6363",
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Khozan H 3 A.",
@@ -50,8 +50,8 @@
       "race": "arette",
       "distance": "1.600",
       "cat": "",
-      "status": "-P/6364",
-      "lastUpdate": 1797241885201
+      "status": "VA-P/6364",
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Obnoxious H 2 A.",
@@ -60,8 +60,8 @@
       "race": "borderes",
       "distance": "1.400",
       "cat": "",
-      "status": "-P/6361",
-      "lastUpdate": 1797241885201
+      "status": "VA-P/6361",
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Tamar F 3 A.",
@@ -70,8 +70,8 @@
       "race": "petite etoile",
       "distance": "1.900",
       "cat": "",
-      "status": "-P/587",
-      "lastUpdate": 1797241885201
+      "status": "VA-P/587",
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Hottot H 3 A.",
@@ -81,7 +81,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "VA-P/6431",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Hottot H 3 A.",
@@ -91,7 +91,7 @@
       "distance": "2.400",
       "cat": "",
       "status": "VA-P/6489",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Durythme H 5 A.",
@@ -101,7 +101,7 @@
       "distance": "1.400",
       "cat": "",
       "status": "VA-P/1327",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Hottot H 3 A.",
@@ -111,7 +111,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1323",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Lesson F 2 A.",
@@ -121,7 +121,7 @@
       "distance": "1.300",
       "cat": "",
       "status": "VA-P/1325",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Vatican M 3 A.",
@@ -131,7 +131,7 @@
       "distance": "1.700",
       "cat": "",
       "status": "DP-P/6216",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Hottot H 3 A.",
@@ -141,7 +141,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "AP-P/1307",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -151,7 +151,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "NV-P/1308",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     },
     {
       "horse": "Lesson F 2 A.",
@@ -161,7 +161,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "DP-P/1309(Sup.)",
-      "lastUpdate": 1797241885201
+      "lastUpdate": 1797245182699
     }
   ],
   "results": [
