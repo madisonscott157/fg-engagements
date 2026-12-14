@@ -1,5 +1,18 @@
 [
   {
+    "horse": "Lesson",
+    "date": "14/12/2026",
+    "track": "CHANTILLY",
+    "race": "",
+    "distance": "1.600",
+    "position": "6",
+    "jockey": "C. SOUMILLON",
+    "gain": "0",
+    "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/L1l3RDhEalkvMGNaY0NiaVg3N3Z5Zz09",
+    "horseUrl": "https://www.france-galop.com/fr/cheval/eUFHdHU4R2xXWHR4LzNpZDJ6N3gxQT09",
+    "scrapedAt": "2026-12-14T12:35:31.241Z"
+  },
+  {
     "horse": "Le Ham",
     "date": "08/12/2026",
     "track": "CHANTILLY",
