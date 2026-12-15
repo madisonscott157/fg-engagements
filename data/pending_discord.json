@@ -1,43 +1,6 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {
-    "durythme h.ps. 5 a. | 18/12/2026 | deauville | bourgeauville | 1.400": {
-      "horse": "DURYTHME H.PS. 5 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ck1hc3FmZTFuRU44aEVFaU4wTU9OQT09",
-      "date": "18/12/2026",
-      "track": "DEAUVILLE",
-      "race": "BOURGEAUVILLE",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/cDYzaWpvbDhqL3Jmb2doRktLL3VpQT09",
-      "cat": "(Classe 3)",
-      "dist": "1.400",
-      "statut": "PB-P/1327",
-      "oldStatut": "VA-P/1327"
-    },
-    "hottot h.ps. 3 a. | 18/12/2026 | deauville | ste-mere egl. | 1.900": {
-      "horse": "HOTTOT H.PS. 3 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/dzNvbmQ5bytFTzloOG9mOVZyR2NEdz09",
-      "date": "18/12/2026",
-      "track": "DEAUVILLE",
-      "race": "STE-MERE EGL.",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/TnNPOWtSditPb2hQRGpLTFZCNE9uUT09",
-      "cat": "HAND.",
-      "dist": "1.900",
-      "statut": "ND-P/1323",
-      "oldStatut": "VA-P/1323"
-    },
-    "champagne sunset ire f.ps. 2 a. | 23/12/2026 | deauville | ch. bouillon | 1.900": {
-      "horse": "CHAMPAGNE SUNSET IRE F.PS. 2 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Q0cxODhoSmFRTDd0YVhlbXg1WmtDZz09",
-      "date": "23/12/2026",
-      "track": "DEAUVILLE",
-      "race": "CH. BOUILLON",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/UFByaVAzWHhoT0NXaVJYSll4Nm1xZz09",
-      "cat": "RECL.",
-      "dist": "1.900",
-      "statut": "VA-P/1340",
-      "oldStatut": "-P/1340"
-    }
-  },
-  "lastPosted": "2026-12-15T10:32:18.064Z"
+  "statusUpdates": {},
+  "lastPosted": "2026-12-15T12:26:41.155Z"
 }
