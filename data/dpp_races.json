@@ -1,24 +1,4 @@
 {
-  "lastUpdate": "2026-12-15T08:36:35.700Z",
-  "races": [
-    {
-      "horse": "VATICAN M.PS. 3 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Ly9KU0czNEJFOFRKTklMbWxpMWpkdz09",
-      "statut": "DP-P/6216",
-      "date": "16/12/2026",
-      "track": "PORNICHET",
-      "race": "BOIS JOLI",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/WEtGMHYvdmpmRlV4VXBrbG9rUHFYUT09",
-      "cat": "(Maiden)",
-      "purse": "15.600",
-      "disc": "P",
-      "dist": "1.700",
-      "owner": "CHR. HEAD (S)",
-      "postTime": {
-        "hour": 18,
-        "minute": 30,
-        "formatted": "18h30"
-      }
-    }
-  ]
+  "lastUpdate": "2026-12-15T09:36:01.757Z",
+  "races": []
 }
