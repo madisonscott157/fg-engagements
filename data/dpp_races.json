@@ -1,43 +1,4 @@
 {
-  "lastUpdate": "2026-12-16T11:56:17.017Z",
-  "races": [
-    {
-      "horse": "VATICAN M.PS. 3 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Ly9KU0czNEJFOFRKTklMbWxpMWpkdz09",
-      "statut": "DP-P/6216",
-      "date": "16/12/2026",
-      "track": "PORNICHET",
-      "race": "BOIS JOLI",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/WEtGMHYvdmpmRlV4VXBrbG9rUHFYUT09",
-      "cat": "(Maiden)",
-      "purse": "15.600",
-      "disc": "P",
-      "dist": "1.700",
-      "owner": "CHR. HEAD (S)",
-      "postTime": {
-        "hour": 18,
-        "minute": 30,
-        "formatted": "18h30"
-      }
-    },
-    {
-      "horse": "DURYTHME H.PS. 5 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ck1hc3FmZTFuRU44aEVFaU4wTU9OQT09",
-      "statut": "DP-P/1327",
-      "date": "18/12/2026",
-      "track": "DEAUVILLE",
-      "race": "BOURGEAUVILLE",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/cDYzaWpvbDhqL3Jmb2doRktLL3VpQT09",
-      "cat": "(Classe 3)",
-      "purse": "18.200",
-      "disc": "P",
-      "dist": "1.400",
-      "owner": "CHR. HEAD (S)",
-      "postTime": {
-        "hour": 17,
-        "minute": 48,
-        "formatted": "17h48"
-      }
-    }
-  ]
+  "lastUpdate": "2026-12-16T12:56:17.879Z",
+  "races": []
 }
