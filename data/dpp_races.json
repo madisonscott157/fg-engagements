@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-16T09:01:48.317Z",
+  "lastUpdate": "2026-12-16T10:01:42.815Z",
   "races": [
     {
       "horse": "VATICAN M.PS. 3 a.",
@@ -18,6 +18,25 @@
         "hour": 18,
         "minute": 30,
         "formatted": "18h30"
+      }
+    },
+    {
+      "horse": "DURYTHME H.PS. 5 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/ck1hc3FmZTFuRU44aEVFaU4wTU9OQT09",
+      "statut": "DP-P/1327",
+      "date": "18/12/2026",
+      "track": "DEAUVILLE",
+      "race": "BOURGEAUVILLE",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/cDYzaWpvbDhqL3Jmb2doRktLL3VpQT09",
+      "cat": "(Classe 3)",
+      "purse": "18.200",
+      "disc": "P",
+      "dist": "1.400",
+      "owner": "CHR. HEAD (S)",
+      "postTime": {
+        "hour": 17,
+        "minute": 48,
+        "formatted": "17h48"
       }
     }
   ]
