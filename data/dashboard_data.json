@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-16T23:55:58.380Z",
+  "lastUpdate": "2026-12-17T00:01:02.902Z",
   "upcoming": [
     {
       "horse": "VATICAN M.PS. 3 a.",
@@ -132,16 +132,6 @@
       "cat": "",
       "status": "F1-P/1325",
       "lastUpdate": 1797464628041
-    },
-    {
-      "horse": "Vatican M 3 A.",
-      "date": "16/12/2026",
-      "track": "pornichet",
-      "race": "bois joli",
-      "distance": "1.700",
-      "cat": "",
-      "status": "DP-P/6216",
-      "lastUpdate": 1797451598180
     }
   ],
   "results": [
