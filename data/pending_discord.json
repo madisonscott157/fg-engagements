@@ -1,23 +1,6 @@
 {
-  "partants": {
-    "durythme h.ps. 5 a. | 18/12/2026 | deauville | bourgeauville | 1.400": {
-      "horse": "DURYTHME H.PS. 5 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ck1hc3FmZTFuRU44aEVFaU4wTU9OQT09",
-      "date": "18/12/2026",
-      "postTime": {
-        "hour": 17,
-        "minute": 48,
-        "formatted": "17h48"
-      },
-      "track": "DEAUVILLE",
-      "race": "BOURGEAUVILLE",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/cDYzaWpvbDhqL3Jmb2doRktLL3VpQT09",
-      "cat": "(Classe 3)",
-      "dist": "1.400",
-      "statut": "DP-P/1327"
-    }
-  },
+  "partants": {},
   "newEngagements": {},
   "statusUpdates": {},
-  "lastPosted": "2026-12-16T11:56:17.270Z"
+  "lastPosted": "2026-12-17T09:56:19.447Z"
 }
