@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18T19:10:59.926Z",
+  "lastUpdate": "2026-12-18T19:17:15.495Z",
   "upcoming": [
     {
       "horse": "DURYTHME H.PS. 5 a.",
@@ -41,7 +41,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "VA-P/6369",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Champagne Sunset F 2 A.",
@@ -51,7 +51,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1340",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Hottot H 3 A.",
@@ -61,7 +61,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "F1-P/6364",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Idonotwant F 2 A.",
@@ -71,7 +71,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "PB-P/6363",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Khozan H 3 A.",
@@ -81,7 +81,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "PB-P/6364",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Obnoxious H 2 A.",
@@ -91,7 +91,7 @@
       "distance": "1.400",
       "cat": "",
       "status": "PB-P/6361",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Tamar F 3 A.",
@@ -101,7 +101,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "EL-P/587",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Hottot H 3 A.",
@@ -111,7 +111,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "F1-P/6431",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Hottot H 3 A.",
@@ -121,7 +121,7 @@
       "distance": "2.400",
       "cat": "",
       "status": "DP-P/6489",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Durythme H 5 A.",
@@ -131,7 +131,7 @@
       "distance": "1.400",
       "cat": "",
       "status": "DP-P/1327",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Hottot H 3 A.",
@@ -141,7 +141,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "ND-P/1323",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     },
     {
       "horse": "Lesson F 2 A.",
@@ -151,7 +151,7 @@
       "distance": "1.300",
       "cat": "",
       "status": "F1-P/1325",
-      "lastUpdate": 1797617798490
+      "lastUpdate": 1797621414132
     }
   ],
   "results": [
