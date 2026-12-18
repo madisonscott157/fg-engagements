@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18T10:41:04.930Z",
+  "lastUpdate": "2026-12-18T10:47:16.406Z",
   "upcoming": [
     {
       "horse": "DURYTHME H.PS. 5 a.",
@@ -40,8 +40,8 @@
       "race": "bd des pyrenees",
       "distance": "2.000",
       "cat": "",
-      "status": "-P/6369",
-      "lastUpdate": 1797587223362
+      "status": "VA-P/6369",
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Champagne Sunset F 2 A.",
@@ -51,7 +51,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/1340",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Hottot H 3 A.",
@@ -61,7 +61,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "F1-P/6364",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Idonotwant F 2 A.",
@@ -70,8 +70,8 @@
       "race": "de bernadets",
       "distance": "2.000",
       "cat": "",
-      "status": "VA-P/6363",
-      "lastUpdate": 1797587223362
+      "status": "PB-P/6363",
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Khozan H 3 A.",
@@ -80,8 +80,8 @@
       "race": "arette",
       "distance": "1.600",
       "cat": "",
-      "status": "VA-P/6364",
-      "lastUpdate": 1797587223362
+      "status": "PB-P/6364",
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Obnoxious H 2 A.",
@@ -90,8 +90,8 @@
       "race": "borderes",
       "distance": "1.400",
       "cat": "",
-      "status": "VA-P/6361",
-      "lastUpdate": 1797587223362
+      "status": "PB-P/6361",
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Tamar F 3 A.",
@@ -100,8 +100,8 @@
       "race": "petite etoile",
       "distance": "1.900",
       "cat": "",
-      "status": "DP-P/587",
-      "lastUpdate": 1797587223362
+      "status": "EL-P/587",
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Hottot H 3 A.",
@@ -111,7 +111,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "F1-P/6431",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Hottot H 3 A.",
@@ -121,7 +121,7 @@
       "distance": "2.400",
       "cat": "",
       "status": "DP-P/6489",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Durythme H 5 A.",
@@ -131,7 +131,7 @@
       "distance": "1.400",
       "cat": "",
       "status": "DP-P/1327",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Hottot H 3 A.",
@@ -141,7 +141,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "ND-P/1323",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     },
     {
       "horse": "Lesson F 2 A.",
@@ -151,7 +151,7 @@
       "distance": "1.300",
       "cat": "",
       "status": "F1-P/1325",
-      "lastUpdate": 1797587223362
+      "lastUpdate": 1797590770569
     }
   ],
   "results": [
