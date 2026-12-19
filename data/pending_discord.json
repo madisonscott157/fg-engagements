@@ -1,23 +1,6 @@
 {
-  "partants": {
-    "hottot h.ps. 3 a. | 19/12/2026 | lyon la soie | yvecrique | 2.400": {
-      "horse": "HOTTOT H.PS. 3 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/dzNvbmQ5bytFTzloOG9mOVZyR2NEdz09",
-      "date": "19/12/2026",
-      "postTime": {
-        "hour": 20,
-        "minute": 6,
-        "formatted": "20h06"
-      },
-      "track": "LYON LA SOIE",
-      "race": "YVECRIQUE",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/MHV2K1ZPZHBXQUFOdW93bTlKN1Y0UT09",
-      "cat": "(Classe 3)",
-      "dist": "2.400",
-      "statut": "DP-P/6489"
-    }
-  },
+  "partants": {},
   "newEngagements": {},
   "statusUpdates": {},
-  "lastPosted": "2026-12-18T11:41:30.656Z"
+  "lastPosted": "2026-12-19T09:52:13.231Z"
 }
