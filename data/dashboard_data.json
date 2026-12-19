@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-18T23:56:03.503Z",
+  "lastUpdate": "2026-12-19T00:02:05.791Z",
   "upcoming": [
     {
       "horse": "DURYTHME H.PS. 5 a.",
@@ -121,36 +121,6 @@
       "distance": "2.400",
       "cat": "",
       "status": "DP-P/6489",
-      "lastUpdate": 1797629550664
-    },
-    {
-      "horse": "Durythme H 5 A.",
-      "date": "18/12/2026",
-      "track": "deauville",
-      "race": "bourgeauville",
-      "distance": "1.400",
-      "cat": "",
-      "status": "DP-P/1327",
-      "lastUpdate": 1797629550664
-    },
-    {
-      "horse": "Hottot H 3 A.",
-      "date": "18/12/2026",
-      "track": "deauville",
-      "race": "ste-mere egl.",
-      "distance": "1.900",
-      "cat": "",
-      "status": "ND-P/1323",
-      "lastUpdate": 1797629550664
-    },
-    {
-      "horse": "Lesson F 2 A.",
-      "date": "18/12/2026",
-      "track": "deauville",
-      "race": "la placiere",
-      "distance": "1.300",
-      "cat": "",
-      "status": "F1-P/1325",
       "lastUpdate": 1797629550664
     }
   ],
