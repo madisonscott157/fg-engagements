@@ -1,5 +1,18 @@
 [
   {
+    "horse": "Hottot",
+    "date": "19/12/2026",
+    "track": "LYON LA SOIE",
+    "race": "",
+    "distance": "2.400",
+    "position": "4",
+    "jockey": "M. GRANDIN",
+    "gain": "0",
+    "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/MHV2K1ZPZHBXQUFOdW93bTlKN1Y0UT09",
+    "horseUrl": "https://www.france-galop.com/fr/cheval/dzNvbmQ5bytFTzloOG9mOVZyR2NEdz09",
+    "scrapedAt": "2026-12-19T19:30:39.314Z"
+  },
+  {
     "horse": "Durythme",
     "date": "18/12/2026",
     "track": "DEAUVILLE",
