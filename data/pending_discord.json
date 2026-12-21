@@ -1,6 +1,31 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {},
+  "statusUpdates": {
+    "eclipseoftheheart ire f.ps. 2 a. | 28/12/2026 | pornichet | es pornichet | 1.700": {
+      "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/bXd6c3F5bTBhK2FONTFKd2d4VllKQT09",
+      "date": "28/12/2026",
+      "track": "PORNICHET",
+      "race": "ES PORNICHET",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dEdabmlQbzdwTUM1d3FGcS82bldXQT09",
+      "cat": "(Maiden)",
+      "dist": "1.700",
+      "statut": "VA-P/6233",
+      "oldStatut": "-P/6233"
+    },
+    "durythme h.ps. 5 a. | 29/12/2026 | deauville | utah beach | 1.500": {
+      "horse": "DURYTHME H.PS. 5 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/ck1hc3FmZTFuRU44aEVFaU4wTU9OQT09",
+      "date": "29/12/2026",
+      "track": "DEAUVILLE",
+      "race": "UTAH BEACH",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/VVJlNEtmczVnZDNZRURZTzc1eTFCUT09",
+      "cat": "(Classe 3)",
+      "dist": "1.500",
+      "statut": "VA-P/1357",
+      "oldStatut": "-P/1357"
+    }
+  },
   "lastPosted": "2026-12-21T09:56:30.013Z"
 }
