@@ -1,5 +1,18 @@
 [
   {
+    "horse": "Khozan",
+    "date": "22/12/2026",
+    "track": "PAU",
+    "race": "",
+    "distance": "1.600",
+    "position": "8",
+    "jockey": "E. CORALLO",
+    "gain": "0",
+    "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/K3lEcXlEbGRtRUFDc1FYb09jUnorZz09",
+    "horseUrl": "https://www.france-galop.com/fr/cheval/N2V4YlU3LzRHbzZUV3hTbWkzenVhdz09",
+    "scrapedAt": "2026-12-22T11:40:34.695Z"
+  },
+  {
     "horse": "Hottot",
     "date": "19/12/2026",
     "track": "LYON LA SOIE",
