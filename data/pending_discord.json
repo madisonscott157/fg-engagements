@@ -1,23 +1,6 @@
 {
-  "partants": {
-    "champagne sunset ire f.ps. 2 a. | 23/12/2026 | deauville | ch. bouillon | 1.900": {
-      "horse": "CHAMPAGNE SUNSET IRE F.PS. 2 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Q0cxODhoSmFRTDd0YVhlbXg1WmtDZz09",
-      "date": "23/12/2026",
-      "postTime": {
-        "hour": 14,
-        "minute": 30,
-        "formatted": "14h30"
-      },
-      "track": "DEAUVILLE",
-      "race": "CH. BOUILLON",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/UFByaVAzWHhoT0NXaVJYSll4Nm1xZz09",
-      "cat": "RECL.",
-      "dist": "1.900",
-      "statut": "DP-P/1340"
-    }
-  },
+  "partants": {},
   "newEngagements": {},
   "statusUpdates": {},
-  "lastPosted": "2026-12-22T09:56:47.187Z"
+  "lastPosted": "2026-12-23T09:51:05.216Z"
 }
