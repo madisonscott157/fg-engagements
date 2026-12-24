@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-23T23:56:49.459Z",
+  "lastUpdate": "2026-12-24T00:01:41.866Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -72,16 +72,6 @@
       "cat": "",
       "status": "VA-P/6369",
       "lastUpdate": 1798070166425
-    },
-    {
-      "horse": "Champagne Sunset F 2 A.",
-      "date": "23/12/2026",
-      "track": "deauville",
-      "race": "ch. bouillon",
-      "distance": "1.900",
-      "cat": "",
-      "status": "DP-P/1340",
-      "lastUpdate": 1798058472938
     }
   ],
   "results": [
