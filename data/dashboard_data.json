@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-24T11:41:55.938Z",
+  "lastUpdate": "2026-12-24T11:47:12.075Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -50,8 +50,8 @@
       "race": "utah beach",
       "distance": "1.500",
       "cat": "",
-      "status": "VA-P/1357",
-      "lastUpdate": 1798109462854
+      "status": "F1-P/1357",
+      "lastUpdate": 1798112788711
     },
     {
       "horse": "Eclipseoftheheart F 2 A.",
@@ -60,8 +60,8 @@
       "race": "es pornichet",
       "distance": "1.700",
       "cat": "",
-      "status": "VA-P/6233",
-      "lastUpdate": 1798109462854
+      "status": "PB-P/6233",
+      "lastUpdate": 1798112788711
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -70,8 +70,8 @@
       "race": "bd des pyrenees",
       "distance": "2.000",
       "cat": "",
-      "status": "VA-P/6369",
-      "lastUpdate": 1798109462854
+      "status": "ND-P/6369",
+      "lastUpdate": 1798112788711
     }
   ],
   "results": [
