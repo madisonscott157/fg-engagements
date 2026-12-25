@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-25T07:55:56.485Z",
+  "lastUpdate": "2026-12-25T08:02:03.229Z",
   "upcoming": [
     {
       "horse": "IDONOTWANT USA F.PS. 2 a.",
@@ -51,7 +51,7 @@
       "distance": "1.500",
       "cat": "",
       "status": "F1-P/1357",
-      "lastUpdate": 1798182099014
+      "lastUpdate": 1798185698760
     },
     {
       "horse": "Eclipseoftheheart F 2 A.",
@@ -61,7 +61,7 @@
       "distance": "1.700",
       "cat": "",
       "status": "PB-P/6233",
-      "lastUpdate": 1798182099014
+      "lastUpdate": 1798185698760
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -71,7 +71,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "ND-P/6369",
-      "lastUpdate": 1798182099014
+      "lastUpdate": 1798185698760
     }
   ],
   "results": [
