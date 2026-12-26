@@ -1,4 +1,24 @@
 {
-  "lastUpdate": "2026-12-26T09:01:24.013Z",
-  "races": []
+  "lastUpdate": "2026-12-26T09:56:38.639Z",
+  "races": [
+    {
+      "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/bXd6c3F5bTBhK2FONTFKd2d4VllKQT09",
+      "statut": "DP-P/6233",
+      "date": "28/12/2026",
+      "track": "PORNICHET",
+      "race": "ES PORNICHET",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dEdabmlQbzdwTUM1d3FGcS82bldXQT09",
+      "cat": "(Maiden)",
+      "purse": "21.000",
+      "disc": "P",
+      "dist": "1.700",
+      "owner": "CHR. HEAD (S)",
+      "postTime": {
+        "hour": 19,
+        "minute": 43,
+        "formatted": "19h43"
+      }
+    }
+  ]
 }
