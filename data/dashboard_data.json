@@ -1,45 +1,15 @@
 {
-  "lastUpdate": "2026-12-26T09:57:32.587Z",
+  "lastUpdate": "2026-12-26T10:01:37.745Z",
   "upcoming": [
     {
-      "horse": "IDONOTWANT USA F.PS. 2 a.",
-      "date": "22/12/2026",
-      "track": "PAU",
-      "race": "DE BERNADETS",
-      "distance": "2.000",
+      "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
+      "date": "28/12/2026",
+      "track": "PORNICHET",
+      "race": "ES PORNICHET",
+      "distance": "1.700",
       "cat": "(Maiden)",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/NjhGRGF3MmVyaFBGVWEvZkN2bHdOdz09",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Tjluc3RjdG5jdVRQOU56QTFQZVZPUT09"
-    },
-    {
-      "horse": "KHOZAN GB H.PS. 3 a.",
-      "date": "22/12/2026",
-      "track": "PAU",
-      "race": "ARETTE",
-      "distance": "1.600",
-      "cat": "(Classe 2)",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/K3lEcXlEbGRtRUFDc1FYb09jUnorZz09",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/N2V4YlU3LzRHbzZUV3hTbWkzenVhdz09"
-    },
-    {
-      "horse": "OBNOXIOUS GB H.PS. 2 a.",
-      "date": "22/12/2026",
-      "track": "PAU",
-      "race": "BORDERES",
-      "distance": "1.400",
-      "cat": "(Maiden)",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/d3FoOTR1VU94enlVK1ZyWUVyVEdYQT09",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/cmd1enhFb2FLdkVvYnRWQTN5ZmJ4dz09"
-    },
-    {
-      "horse": "CHAMPAGNE SUNSET IRE F.PS. 2 a.",
-      "date": "23/12/2026",
-      "track": "DEAUVILLE",
-      "race": "CH. BOUILLON",
-      "distance": "1.900",
-      "cat": "RECL.",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/UFByaVAzWHhoT0NXaVJYSll4Nm1xZz09",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/Q0cxODhoSmFRTDd0YVhlbXg1WmtDZz09"
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dEdabmlQbzdwTUM1d3FGcS82bldXQT09",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/bXd6c3F5bTBhK2FONTFKd2d4VllKQT09"
     }
   ],
   "engagements": [
