@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-27T14:18:18.025Z",
+  "lastUpdate": "2026-12-27T14:21:10.553Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -21,7 +21,7 @@
       "distance": "1.500",
       "cat": "",
       "status": "F1-P/1357",
-      "lastUpdate": 1798381067205
+      "lastUpdate": 1798381241724
     },
     {
       "horse": "Eclipseoftheheart F 2 A.",
@@ -31,7 +31,7 @@
       "distance": "1.700",
       "cat": "",
       "status": "DP-P/6233",
-      "lastUpdate": 1798381067205
+      "lastUpdate": 1798381241724
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -41,7 +41,7 @@
       "distance": "2.000",
       "cat": "",
       "status": "ND-P/6369",
-      "lastUpdate": 1798381067205
+      "lastUpdate": 1798381241724
     }
   ],
   "results": [
