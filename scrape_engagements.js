@@ -7,7 +7,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const { google } = require('googleapis');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
-const { byRace, chunkLines, declaredRunners, newEntry, statusChange } = require('./lib/discord_format');
+const { chunkLines, declaredRunners, newEntries, statusChanges } = require('./lib/discord_format');
 const { recordSuccess, handleScrapeFailure } = require('./lib/scrape_health');
 
 // Consecutive unreachable-site runs tolerated before CI goes red. This workflow
@@ -1345,12 +1345,8 @@ async function attachPostTimes(page, rows) {
   const cachedPostTimes = await loadCachedPostTimes();
   const withTime = pendingPartants.map(r => ({ ...r, postTime: r.postTime || cachedPostTimes.get(r.raceUrl) || null }));
 
-  // One line per race, naming every horse of ours in it.
-  const payloads = chunkLines([
-    ...byRace(withTime).map(declaredRunners),
-    ...byRace(pendingNew).map(newEntry),
-    ...byRace(pendingUpdates).map(statusChange),
-  ]);
+  // One message per section, one line per race, naming every horse of ours in it.
+  const payloads = [declaredRunners(withTime), newEntries(pendingNew), statusChanges(pendingUpdates)].flatMap(lines => chunkLines(lines));
 
   for (const content of payloads) {
     const res = await fetch(WEBHOOK, {
