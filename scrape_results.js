@@ -7,6 +7,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const { google } = require('googleapis');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
+const { byRace, result } = require('./lib/discord_format');
 const { recordSuccess, handleScrapeFailure } = require('./lib/scrape_health');
 
 // Consecutive unreachable-site runs tolerated before CI goes red. This workflow
@@ -97,12 +98,6 @@ const cleanHorseNameForSheet = (name) => {
     .join(' ');
 
   return cleaned;
-};
-
-// Clean horse name for Discord: remove PS. but keep country/sex/age
-const cleanHorseNameForDiscord = (name) => {
-  if (!name) return '';
-  return name.replace(/\.PS\./g, '.').replace(/PS\./g, '').trim();
 };
 
 // Clean category: ((Classe 2)) -> (C2), ((Maiden)) -> (Maiden)
@@ -663,29 +658,26 @@ async function scrapeResults() {
   return out;
 }
 
-const formatLink = (text, url) => {
-  if (url && url.startsWith('http')) {
-    return `[${text}](${url})`;
-  }
-  return text;
-};
-
-function chunkLines(header, lines, maxLen = 1800) {
+// Lines grouped into messages under Discord's 2000-character limit.
+function chunkLines(lines, maxLen = 1800) {
   const chunks = [];
-  let buf = [];
-  let len = header.length + 1;
   for (const ln of lines) {
-    if (len + ln.length + 1 > maxLen) {
-      chunks.push(`${header}\n${buf.join('\n')}`);
-      buf = [ln];
-      len = header.length + 1 + ln.length + 1;
-    } else {
-      buf.push(ln);
-      len += ln.length + 1;
-    }
+    const last = chunks[chunks.length - 1];
+    if (last !== undefined && last.length + ln.length + 1 <= maxLen) chunks[chunks.length - 1] = `${last}\n${ln}`;
+    else chunks.push(ln);
   }
-  if (buf.length) chunks.push(`${header}\n${buf.join('\n')}`);
   return chunks;
+}
+
+// Race address -> name, from the engagements scraper: the results page does not print the name.
+async function loadRaceNames() {
+  try {
+    const seen = JSON.parse(await fs.readFile(path.join(STORE_DIR, 'seen.json'), 'utf8'));
+    return new Map(seen.filter(([, v]) => v.raceUrl).map(([k, v]) => [v.raceUrl, (k.split(' | ')[3] || '').toUpperCase()]));
+  } catch (err) {
+    console.log('Race names not available: ' + err.message);
+    return new Map();
+  }
 }
 
 (async () => {
@@ -787,12 +779,9 @@ function chunkLines(header, lines, maxLen = 1800) {
 
   const pending = await loadPendingTracking();
 
-  const today = new Date().toISOString().slice(0, 10);
-  const lines = newResults.map(
-    r => `${formatLink(cleanHorseNameForDiscord(r.horse), r.horseUrl)} - Place: ${r.place} - ${r.distance} - ${cleanCategory(r.cat) || '-'} - ${r.hippodrome} - ${formatLink(r.date, r.raceUrl)}`
-  );
-
-  const chunks = chunkLines(`**NOUVEAUX RESULTATS - ${today}**`, lines);
+  // One line per race, naming every horse of ours in it.
+  const raceNames = await loadRaceNames();
+  const chunks = chunkLines(byRace(newResults).map(runners => result(runners, raceNames.get(runners[0].raceUrl))));
 
   for (const content of chunks) {
     const res = await fetch(WEBHOOK, {
@@ -811,12 +800,15 @@ function chunkLines(header, lines, maxLen = 1800) {
     }
   }
 
-  const existingRaceUrls = new Set(pending.map(p => p.raceUrl));
-
+  // One tracking check per race; a second horse of ours joins the race already waiting.
   for (const r of newResults) {
-    if (r.raceUrl && !existingRaceUrls.has(r.raceUrl)) {
+    if (!r.raceUrl) continue;
+    const waiting = pending.find(p => p.raceUrl === r.raceUrl);
+    if (waiting) {
+      waiting.horses = [...new Set([...(waiting.horses || [waiting.horse]), r.horse])];
+    } else {
       pending.push({
-        horse: r.horse,
+        horses: [r.horse],
         date: r.date,
         raceUrl: r.raceUrl,
         hippodrome: r.hippodrome,

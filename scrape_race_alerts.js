@@ -5,6 +5,7 @@ const { chromium } = require('playwright');
 const fs = require('fs/promises');
 const path = require('path');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
+const { horseName, names, byRace, raceAlert } = require('./lib/discord_format');
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK_RACE_ALERTS;
 
@@ -376,7 +377,10 @@ async function checkAndSendAlerts() {
   const currentMinutes = parisTime.hour * 60 + parisTime.minute;
   const alertsSent = [];
 
-  for (const race of futureRaces) {
+  // One alert per race, naming every horse of ours in it.
+  for (const runners of byRace(futureRaces)) {
+    const race = runners[0];
+    const horses = names(runners.map(r => horseName(r.horse)));
     const alertKey = `${race.raceUrl}`;
     
     if (sentAlerts.has(alertKey)) {
@@ -412,26 +416,20 @@ async function checkAndSendAlerts() {
     if (currentMinutes >= windowStartMinutes && currentMinutes < windowEndMinutes) {
       const minutesUntilRace = raceMinutes - currentMinutes;
       
-      console.log(`🚨 SENDING ALERT for ${race.horse} - Race at ${postTime.formatted} (${minutesUntilRace} min)`);
+      console.log(`🚨 SENDING ALERT for ${horses} - Race at ${postTime.formatted} (${minutesUntilRace} min)`);
 
-      // Format race name with category if available
-      const raceDisplay = race.cat ? `${race.race} (${race.cat})` : race.race;
-      
-      // Format distance if available (e.g., "1.400" -> "1400m")
-      const distDisplay = race.dist ? ` — ${race.dist.replace('.', '')}m` : '';
-      
-      const content = `🚨 **ALERTE COURSE**\n⏰ **Départ:** ${postTime.formatted}\n\n🐴 **${race.horse}**\n📍 **Hippodrome:** ${race.track}\n🏆 **Course:** ${raceDisplay}${distDisplay}\n🔗 [**Voir la course**](${race.raceUrl})`;
+      const content = raceAlert(runners);
 
       try {
         const res = await fetch(WEBHOOK, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ content, allowed_mentions: { parse: [] } }),
+          body: JSON.stringify({ content, allowed_mentions: { parse: [] }, flags: 4 }), // 4: no link preview
         });
 
         if (res.ok) {
           sentAlerts.add(alertKey);
-          alertsSent.push(race.horse);
+          alertsSent.push(horses);
           console.log(`  ✅ Alert sent successfully`);
         } else {
           console.error('  ❌ Discord webhook failed:', await res.text());

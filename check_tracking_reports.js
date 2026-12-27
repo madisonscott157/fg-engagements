@@ -5,6 +5,7 @@ const { chromium } = require('playwright');
 const fs = require('fs/promises');
 const path = require('path');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
+const { horseName, names, trackingReport } = require('./lib/discord_format');
 
 const WEBHOOK = process.env.DISCORD_WEBHOOK_RESULTS;
 const FG_EMAIL = process.env.FRANCE_GALOP_EMAIL;
@@ -22,6 +23,7 @@ if (!FG_EMAIL || !FG_PASSWORD) {
 const STORE_DIR = 'data';
 const PENDING_FILE = path.join(STORE_DIR, 'pending_tracking.json');
 const POSTED_FILE = path.join(STORE_DIR, 'posted_tracking.json');
+const REPORTS_FILE = path.join(STORE_DIR, 'tracking_reports.json');
 
 async function loadPendingTracking() {
   try {
@@ -48,6 +50,28 @@ async function loadPostedTracking() {
 async function savePostedTracking(set) {
   const arr = Array.from(set).slice(-500); // keep last 500
   await fs.writeFile(POSTED_FILE, JSON.stringify(arr, null, 2), 'utf8');
+}
+
+// Every report found, with its address: Headquarters can show it beside the result (same raceUrl).
+async function saveReports(found) {
+  let reports = [];
+  try {
+    reports = JSON.parse(await fs.readFile(REPORTS_FILE, 'utf8'));
+  } catch (err) {
+    // A file that cannot be read is never replaced by a shorter one.
+    if (err.code !== 'ENOENT') throw err;
+  }
+  for (const r of found) {
+    reports.push({
+      horses: r.horses.map(horseName),
+      date: r.date,
+      hippodrome: r.hippodrome,
+      raceUrl: r.raceUrl,
+      trackingUrl: r.trackingUrl,
+      foundAt: new Date().toISOString(),
+    });
+  }
+  await fs.writeFile(REPORTS_FILE, JSON.stringify(reports, null, 2), 'utf8');
 }
 
 async function checkForTracking(page, raceUrl) {
@@ -109,7 +133,8 @@ async function checkForTracking(page, raceUrl) {
 }
 
 (async () => {
-  let pending = await loadPendingTracking();
+  // A race queued by an older version holds one name under `horse`.
+  const pending = (await loadPendingTracking()).map(r => ({ ...r, horses: r.horses || [r.horse] }));
   const posted = await loadPostedTracking();
 
   if (pending.length === 0) {
@@ -130,12 +155,12 @@ async function checkForTracking(page, raceUrl) {
     const age = now - race.addedAt;
 
     if (posted.has(race.raceUrl)) {
-      console.log(`⏭️  ${race.horse} (${race.date}) - already posted, removing from queue`);
+      console.log(`⏭️  ${names(race.horses)} (${race.date}) - already posted, removing from queue`);
       continue;
     }
 
     if (age > MAX_TRACKING_WAIT) {
-      console.log(`⏱️  ${race.horse} (${race.date}) - exceeded 90min, removing from queue`);
+      console.log(`⏱️  ${names(race.horses)} (${race.date}) - exceeded 90min, removing from queue`);
       continue;
     }
 
@@ -170,16 +195,15 @@ async function checkForTracking(page, raceUrl) {
 
     try {
       for (const { race, age } of racesToCheck) {
-        console.log(`Checking tracking for: ${race.horse} (${race.date})...`);
+        console.log(`Checking tracking for: ${names(race.horses)} (${race.date})...`);
         const trackingUrl = await checkForTracking(page, race.raceUrl);
 
         if (trackingUrl) {
-          console.log(`✅ Found tracking report for ${race.horse}!`);
+          console.log(`✅ Found tracking report for ${names(race.horses)}!`);
           found.push({ ...race, trackingUrl });
-          posted.add(race.raceUrl);
         } else {
           const ageMinutes = Math.round(age / (60 * 1000));
-          console.log(`⏳ No tracking yet for ${race.horse} (age: ${ageMinutes}min)`);
+          console.log(`⏳ No tracking yet for ${names(race.horses)} (age: ${ageMinutes}min)`);
           stillPending.push(race);
         }
       }
@@ -188,24 +212,35 @@ async function checkForTracking(page, raceUrl) {
     }
   }
 
-  // Post tracking reports to Discord
+  // Post tracking reports to Discord. One that could not be sent stays in the queue for the next run.
+  const sent = [];
   for (const r of found) {
-    const content = `📊 **RAPPORT DE TRACKING DISPONIBLE**\n• **Cheval:** ${r.horse}\n• **Course:** [${r.date} - ${r.hippodrome}](${r.raceUrl})\n• [**📄 Tracking Report**](${r.trackingUrl})`;
+    let error = null;
+    try {
+      const res = await fetch(WEBHOOK, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ content: trackingReport(r), allowed_mentions: { parse: [] }, flags: 4 }), // 4: no link preview
+      });
+      if (!res.ok) error = await res.text();
+    } catch (err) {
+      error = err.message;
+    }
 
-    const res = await fetch(WEBHOOK, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ content, allowed_mentions: { parse: [] } }),
-    });
-
-    if (!res.ok) {
-      console.error('Discord webhook failed', await res.text());
+    if (error) {
+      console.error('Discord webhook failed', error);
+      const { trackingUrl, ...race } = r;
+      stillPending.push(race);
+    } else {
+      posted.add(r.raceUrl);
+      sent.push(r);
     }
   }
 
   // Save updated pending list and posted list
   await savePendingTracking(stillPending);
   await savePostedTracking(posted);
+  if (sent.length > 0) await saveReports(sent); // last: an error here must not make a report post twice
 
-  console.log(`✅ Posted ${found.length} tracking reports, ${stillPending.length} still pending`);
+  console.log(`✅ Posted ${sent.length} tracking reports, ${stillPending.length} still pending`);
 })();

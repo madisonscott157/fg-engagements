@@ -7,6 +7,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const { google } = require('googleapis');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
+const { byRace, entry } = require('./lib/discord_format');
 const { recordSuccess, handleScrapeFailure } = require('./lib/scrape_health');
 
 // Consecutive unreachable-site runs tolerated before CI goes red. This workflow
@@ -202,20 +203,6 @@ const cleanDoubleParens = (str) => {
   // Also shorten Classe to C in race names
   cleaned = cleaned.replace(/Classe\s*(\d)/gi, 'C$1');
   return cleaned;
-};
-
-// Clean horse name for Discord: remove PS. but keep country/sex/age
-const cleanHorseNameForDiscord = (name) => {
-  if (!name) return '';
-  return name.replace(/\.PS\./g, '.').replace(/PS\./g, '').trim();
-};
-
-// Format name with optional hyperlink for Discord
-const formatLink = (text, url) => {
-  if (url && url.startsWith('http')) {
-    return '[' + text + '](' + url + ')';
-  }
-  return text;
 };
 
 async function loadSeen() {
@@ -1374,35 +1361,25 @@ function chunkLines(header, lines, maxLen = 1800) {
 
   // Partants queued before their time was known: fall back to the race-alerts cache.
   const cachedPostTimes = await loadCachedPostTimes();
-  const partantTime = (r) => {
-    const t = r.postTime || cachedPostTimes.get(r.raceUrl);
-    return t ? ' — ' + t.formatted : '';
-  };
+  const withTime = pendingPartants.map(r => ({ ...r, postTime: r.postTime || cachedPostTimes.get(r.raceUrl) || null }));
 
-  const linesDPP = pendingPartants.map(
-    r => '• ' + formatLink(cleanHorseNameForDiscord(r.horse), r.horseUrl) + ' — ' + r.date + partantTime(r) + ' — ' + r.track + ' — ' + formatLink(cleanDoubleParens(r.race), r.raceUrl) + ' (' + (cleanCategory(r.cat) || '-') + ') — ' + (r.dist || '-') + ' — Statut: ' + cleanStatus(r.statut)
-  );
-
-  const linesNew = pendingNew.map(
-    r => '• ' + formatLink(cleanHorseNameForDiscord(r.horse), r.horseUrl) + ' — ' + r.date + ' — ' + r.track + ' — ' + formatLink(cleanDoubleParens(r.race), r.raceUrl) + ' (' + (cleanCategory(r.cat) || '-') + ') — ' + (r.dist || '-') + ' — Statut: ' + cleanStatus(r.statut)
-  );
-
-  const linesUpd = pendingUpdates.map(
-    r => '• ' + formatLink(cleanHorseNameForDiscord(r.horse), r.horseUrl) + ' — ' + r.date + ' — ' + r.track + ' — ' + formatLink(cleanDoubleParens(r.race), r.raceUrl) + ' (' + (cleanCategory(r.cat) || '-') + ') — ' + (r.dist || '-') + ' — Statut: ' + cleanStatus(r.oldStatut) + ' → ' + cleanStatus(r.statut)
-  );
+  // One line per race, naming every horse of ours in it.
+  const linesDPP = byRace(withTime).map(runners => entry(runners));
+  const linesNew = byRace(pendingNew).map(runners => entry(runners, r => cleanStatus(r.statut)));
+  const linesUpd = byRace(pendingUpdates).map(runners => entry(runners, r => cleanStatus(r.oldStatut) + ' → ' + cleanStatus(r.statut)));
 
   const payloads = [];
 
   if (linesDPP.length) {
-    payloads.push(...chunkLines('🏇 **PARTANTS — ' + today + '**', linesDPP));
+    payloads.push(...chunkLines('🏇 **Declared runners**', linesDPP));
   }
 
   if (linesNew.length) {
-    payloads.push(...chunkLines('🆕 **Nouvelles engagements — ' + today + '**', linesNew));
+    payloads.push(...chunkLines('🆕 **New entries**', linesNew));
   }
 
   if (linesUpd.length) {
-    payloads.push(...chunkLines('🔄 **Statut mis à jour — ' + today + '**', linesUpd));
+    payloads.push(...chunkLines('🔄 **France Galop status changed**', linesUpd));
   }
 
   for (const content of payloads) {

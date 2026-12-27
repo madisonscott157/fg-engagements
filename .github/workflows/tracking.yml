@@ -83,7 +83,7 @@ jobs:
           git config --local user.name "github-actions[bot]"
 
           git fetch origin main
-          git add data/pending_tracking.json data/posted_tracking.json
+          git add data/pending_tracking.json data/posted_tracking.json data/tracking_reports.json
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
