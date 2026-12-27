@@ -691,6 +691,9 @@ function chunkLines(header, lines, maxLen = 1800) {
 (async () => {
   const seen = await loadSeen();
   const results = await scrapeResults();
+  // The site was reachable: clear any consecutive-failure streak now, because a run
+  // with no new results exits early below.
+  await recordSuccess('results');
 
   const newResults = [];
   for (const r of results) {
@@ -824,7 +827,6 @@ function chunkLines(header, lines, maxLen = 1800) {
 
   await saveSeen(seen);
   await savePendingTracking(pending);
-  await recordSuccess('results');
 
   console.log(`Posted ${newResults.length} new results, ${pending.length} races queued for tracking check`);
 })().catch(err => handleScrapeFailure('results', err, { threshold: UNREACHABLE_THRESHOLD }));
