@@ -122,9 +122,11 @@ async function shouldUpdateRaceData() {
     return true;
   }
 
-  // Check if ALL DPP races are in stored_races with post times (not just today's)
-  const storedUrls = new Set(storedRaces.filter(r => r.postTime).map(r => r.raceUrl));
-  const missingRaces = dppRaces.filter(r => r.raceUrl && !storedUrls.has(r.raceUrl));
+  // Check if ALL DPP races are in stored_races with post times (not just today's).
+  // By race and horse: a second horse of ours may be declared after the first one was stored.
+  const runnerKey = r => `${r.raceUrl} | ${r.horse}`;
+  const stored = new Set(storedRaces.filter(r => r.postTime).map(runnerKey));
+  const missingRaces = dppRaces.filter(r => r.raceUrl && !stored.has(runnerKey(r)));
 
   if (missingRaces.length > 0) {
     console.log(`📋 ${missingRaces.length} races missing post times - will update`);

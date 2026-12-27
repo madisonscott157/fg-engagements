@@ -24,10 +24,13 @@ Engagements are scraped every 2 hours but Discord messages are batched and sent 
 ├── scrape_race_alerts.js      # Pre-race Discord alerts (caches post times)
 ├── check_tracking_reports.js  # Post-race tracking reports (90 min window)
 ├── build_dashboard_data.js    # Dashboard data compiler
+├── lib/discord_format.js      # Wording of every Discord message (change the style here)
 ├── index.html                 # Dashboard UI
 ├── package.json               # Locked dependencies
 ├── data/                      # Scraped data (auto-updated)
 │   ├── pending_discord.json   # Accumulated Discord changes between posts
+│   ├── pending_tracking.json  # Races waiting for a tracking report (`horses`: all of ours in the race)
+│   ├── tracking_reports.json  # Tracking report addresses, from 27 Dec 2026 (same `raceUrl` as the results)
 │   └── ...                    # Other state files
 └── .github/workflows/         # GitHub Actions configs
 ```
