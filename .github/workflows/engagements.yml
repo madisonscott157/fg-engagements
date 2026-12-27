@@ -67,8 +67,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .fg-session.json
-          key: fg-session-v2-${{ github.run_id }}
-          restore-keys: fg-session-v2-
+          key: fg-session-v3-${{ github.run_id }}
+          restore-keys: fg-session-v3-
 
       - name: Run scraper
         env:
@@ -79,6 +79,7 @@ jobs:
           DOC_ID: ${{ secrets.DOC_ID }}
           FRANCE_GALOP_EMAIL: ${{ secrets.FRANCE_GALOP_EMAIL }}
           FRANCE_GALOP_PASSWORD: ${{ secrets.FRANCE_GALOP_PASSWORD }}
+          FG_SESSION_KEY: ${{ secrets.FG_SESSION_KEY }}
           MANUAL_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.force_post == true }}
         run: node scrape_engagements.js
 
@@ -87,7 +88,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .fg-session.json
-          key: fg-session-v2-${{ github.run_id }}
+          key: fg-session-v3-${{ github.run_id }}
 
       - name: Commit and push data files
         run: |
