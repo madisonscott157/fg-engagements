@@ -50,6 +50,7 @@ Engagements are scraped every 2 hours but Discord messages are batched and sent 
 - `DISCORD_WEBHOOK_URL` - Discord webhook for engagements
 - `DISCORD_WEBHOOK_RESULTS` - Discord webhook for results
 - `DISCORD_WEBHOOK_RACE_ALERTS` - Discord webhook for race alerts
+- `FG_SESSION_KEY` - Random text that encrypts the saved France Galop session
 - `GOOGLE_SERVICE_ACCOUNT` - Google API credentials (optional)
 - `SPREADSHEET_ID` - Google Sheet ID (optional)
 - `DOC_ID` - Google Doc ID (optional)

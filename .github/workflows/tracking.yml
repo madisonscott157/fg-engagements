@@ -60,14 +60,15 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .fg-session.json
-          key: fg-session-v2-${{ github.run_id }}
-          restore-keys: fg-session-v2-
+          key: fg-session-v3-${{ github.run_id }}
+          restore-keys: fg-session-v3-
 
       - name: Run tracking checker
         env:
           DISCORD_WEBHOOK_RESULTS: ${{ secrets.DISCORD_WEBHOOK_RESULTS }}
           FRANCE_GALOP_EMAIL: ${{ secrets.FRANCE_GALOP_EMAIL }}
           FRANCE_GALOP_PASSWORD: ${{ secrets.FRANCE_GALOP_PASSWORD }}
+          FG_SESSION_KEY: ${{ secrets.FG_SESSION_KEY }}
         run: node check_tracking_reports.js
 
       - name: Save France Galop session cache
@@ -75,7 +76,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .fg-session.json
-          key: fg-session-v2-${{ github.run_id }}
+          key: fg-session-v3-${{ github.run_id }}
 
       - name: Commit and push data files
         run: |
