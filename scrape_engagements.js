@@ -7,7 +7,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const { google } = require('googleapis');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
-const { byRace, entry } = require('./lib/discord_format');
+const { byRace, chunkLines, declaredRunners, newEntry, statusChange } = require('./lib/discord_format');
 const { recordSuccess, handleScrapeFailure } = require('./lib/scrape_health');
 
 // Consecutive unreachable-site runs tolerated before CI goes red. This workflow
@@ -1104,24 +1104,6 @@ async function attachPostTimes(page, rows) {
   }
 }
 
-function chunkLines(header, lines, maxLen = 1800) {
-  const chunks = [];
-  let buf = [];
-  let len = header.length + 1;
-  for (const ln of lines) {
-    if (len + ln.length + 1 > maxLen) {
-      chunks.push(header + '\n' + buf.join('\n'));
-      buf = [ln];
-      len = header.length + 1 + ln.length + 1;
-    } else {
-      buf.push(ln);
-      len += ln.length + 1;
-    }
-  }
-  if (buf.length) chunks.push(header + '\n' + buf.join('\n'));
-  return chunks;
-}
-
 (async () => {
   const seen = await loadSeen();
   const postedPartants = await loadPostedPartants();
@@ -1364,23 +1346,11 @@ function chunkLines(header, lines, maxLen = 1800) {
   const withTime = pendingPartants.map(r => ({ ...r, postTime: r.postTime || cachedPostTimes.get(r.raceUrl) || null }));
 
   // One line per race, naming every horse of ours in it.
-  const linesDPP = byRace(withTime).map(runners => entry(runners));
-  const linesNew = byRace(pendingNew).map(runners => entry(runners, r => cleanStatus(r.statut)));
-  const linesUpd = byRace(pendingUpdates).map(runners => entry(runners, r => cleanStatus(r.oldStatut) + ' → ' + cleanStatus(r.statut)));
-
-  const payloads = [];
-
-  if (linesDPP.length) {
-    payloads.push(...chunkLines('🏇 **Declared runners**', linesDPP));
-  }
-
-  if (linesNew.length) {
-    payloads.push(...chunkLines('🆕 **New entries**', linesNew));
-  }
-
-  if (linesUpd.length) {
-    payloads.push(...chunkLines('🔄 **France Galop status changed**', linesUpd));
-  }
+  const payloads = chunkLines([
+    ...byRace(withTime).map(declaredRunners),
+    ...byRace(pendingNew).map(newEntry),
+    ...byRace(pendingUpdates).map(statusChange),
+  ]);
 
   for (const content of payloads) {
     const res = await fetch(WEBHOOK, {

@@ -7,7 +7,7 @@ const fs = require('fs/promises');
 const path = require('path');
 const { google } = require('googleapis');
 const { ensureLoggedIn, loadSessionStorageState } = require('./lib/fg_login');
-const { byRace, result } = require('./lib/discord_format');
+const { byRace, chunkLines, result } = require('./lib/discord_format');
 const { recordSuccess, handleScrapeFailure } = require('./lib/scrape_health');
 
 // Consecutive unreachable-site runs tolerated before CI goes red. This workflow
@@ -656,17 +656,6 @@ async function scrapeResults() {
   console.log(`Scraped ${out.length} results`);
   await browser.close();
   return out;
-}
-
-// Lines grouped into messages under Discord's 2000-character limit.
-function chunkLines(lines, maxLen = 1800) {
-  const chunks = [];
-  for (const ln of lines) {
-    const last = chunks[chunks.length - 1];
-    if (last !== undefined && last.length + ln.length + 1 <= maxLen) chunks[chunks.length - 1] = `${last}\n${ln}`;
-    else chunks.push(ln);
-  }
-  return chunks;
 }
 
 // Race address -> name, from the engagements scraper: the results page does not print the name.
