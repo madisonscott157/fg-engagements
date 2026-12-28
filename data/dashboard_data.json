@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-28T09:51:02.699Z",
+  "lastUpdate": "2026-12-28T09:56:37.564Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -14,6 +14,16 @@
   ],
   "engagements": [
     {
+      "horse": "Coco Vanille F 3 A.",
+      "date": "02/01/2027",
+      "track": "deauville",
+      "race": "port-mulberry",
+      "distance": "1.900",
+      "cat": "",
+      "status": "-P/3",
+      "lastUpdate": 1798451755837
+    },
+    {
       "horse": "Durythme H 5 A.",
       "date": "29/12/2026",
       "track": "deauville",
@@ -21,7 +31,7 @@
       "distance": "1.500",
       "cat": "",
       "status": "F1-P/1357",
-      "lastUpdate": 1798448200771
+      "lastUpdate": 1798451755837
     },
     {
       "horse": "Eclipseoftheheart F 2 A.",
@@ -31,7 +41,7 @@
       "distance": "1.700",
       "cat": "",
       "status": "DP-P/6233",
-      "lastUpdate": 1798448200771
+      "lastUpdate": 1798451755837
     }
   ],
   "results": [
