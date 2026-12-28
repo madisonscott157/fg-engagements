@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-28T10:45:58.605Z",
+  "lastUpdate": "2026-12-28T10:52:24.194Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -20,8 +20,8 @@
       "race": "port-mulberry",
       "distance": "1.900",
       "cat": "",
-      "status": "-P/3",
-      "lastUpdate": 1798451755837
+      "status": "VA-P/3",
+      "lastUpdate": 1798455091291
     },
     {
       "horse": "Durythme H 5 A.",
@@ -31,7 +31,7 @@
       "distance": "1.500",
       "cat": "",
       "status": "F1-P/1357",
-      "lastUpdate": 1798451755837
+      "lastUpdate": 1798455091291
     },
     {
       "horse": "Eclipseoftheheart F 2 A.",
@@ -41,7 +41,7 @@
       "distance": "1.700",
       "cat": "",
       "status": "DP-P/6233",
-      "lastUpdate": 1798451755837
+      "lastUpdate": 1798455091291
     }
   ],
   "results": [
