@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-27T23:56:59.522Z",
+  "lastUpdate": "2026-12-28T00:01:03.401Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -32,16 +32,6 @@
       "cat": "",
       "status": "DP-P/6233",
       "lastUpdate": 1798414028340
-    },
-    {
-      "horse": "Le Ham M 2 A.",
-      "date": "27/12/2026",
-      "track": "pau",
-      "race": "bd des pyrenees",
-      "distance": "2.000",
-      "cat": "",
-      "status": "ND-P/6369",
-      "lastUpdate": 1798403498712
     }
   ],
   "results": [
