@@ -1,23 +1,6 @@
 {
-  "partants": {
-    "eclipseoftheheart ire f.ps. 2 a. | 28/12/2026 | pornichet | es pornichet | 1.700": {
-      "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/bXd6c3F5bTBhK2FONTFKd2d4VllKQT09",
-      "date": "28/12/2026",
-      "postTime": {
-        "hour": 19,
-        "minute": 43,
-        "formatted": "19h43"
-      },
-      "track": "PORNICHET",
-      "race": "ES PORNICHET",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dEdabmlQbzdwTUM1d3FGcS82bldXQT09",
-      "cat": "(Maiden)",
-      "dist": "1.700",
-      "statut": "DP-P/6233"
-    }
-  },
+  "partants": {},
   "newEngagements": {},
   "statusUpdates": {},
-  "lastPosted": "2026-12-27T09:51:02.264Z"
+  "lastPosted": "2026-12-28T09:56:17.098Z"
 }
