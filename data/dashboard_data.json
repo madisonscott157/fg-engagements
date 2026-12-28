@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-28T18:56:33.539Z",
+  "lastUpdate": "2026-12-28T19:01:31.016Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -45,6 +45,18 @@
     }
   ],
   "results": [
+    {
+      "horse": "Eclipseoftheheart",
+      "date": "28/12/2026",
+      "track": "PORNICHET",
+      "race": "",
+      "distance": "1.700",
+      "position": "1",
+      "jockey": "E. CORALLO",
+      "gain": "0",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dEdabmlQbzdwTUM1d3FGcS82bldXQT09",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/bXd6c3F5bTBhK2FONTFKd2d4VllKQT09"
+    },
     {
       "horse": "Champagne Sunset",
       "date": "23/12/2026",
