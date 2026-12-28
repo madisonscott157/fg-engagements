@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "horses": [
+      "ECLIPSEOFTHEHEART"
+    ],
+    "date": "28/12/2026",
+    "hippodrome": "PORNICHET",
+    "raceUrl": "https://www.france-galop.com/fr/course/detail/2026/P/dEdabmlQbzdwTUM1d3FGcS82bldXQT09",
+    "trackingUrl": "https://www7.france-galop.com/Casaques/Tracking//20261228PLB06_last_times_fr.pdf",
+    "foundAt": "2026-12-28T19:05:33.334Z"
+  }
+]
