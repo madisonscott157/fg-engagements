@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-29T10:46:03.308Z",
+  "lastUpdate": "2026-12-29T10:52:06.159Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -20,8 +20,8 @@
       "race": "pontacq",
       "distance": "1.600",
       "cat": "",
-      "status": "-P/3054",
-      "lastUpdate": 1798537890589
+      "status": "VA-P/3054",
+      "lastUpdate": 1798541468213
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -31,7 +31,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/3",
-      "lastUpdate": 1798537890589
+      "lastUpdate": 1798541468213
     },
     {
       "horse": "Durythme H 5 A.",
@@ -41,7 +41,7 @@
       "distance": "1.500",
       "cat": "",
       "status": "F1-P/1357",
-      "lastUpdate": 1798537890589
+      "lastUpdate": 1798541468213
     }
   ],
   "results": [
