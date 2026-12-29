@@ -1,6 +1,19 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {},
+  "statusUpdates": {
+    "le ham m.ps. 2 a. | 06/01/2027 | pau | pontacq | 1.600": {
+      "horse": "LE HAM M.PS. 2 a.",
+      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09",
+      "date": "06/01/2027",
+      "track": "PAU",
+      "race": "PONTACQ",
+      "raceUrl": "https://www.france-galop.com/fr/course/detail/2027/P/dU1jTVFiemNmemRXRlRmNUVOMDBRdz09",
+      "cat": "(Classe 2)",
+      "dist": "1.600",
+      "statut": "VA-P/3054",
+      "oldStatut": "-P/3054"
+    }
+  },
   "lastPosted": "2026-12-29T09:51:56.957Z"
 }
