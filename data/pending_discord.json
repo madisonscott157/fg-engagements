@@ -1,31 +1,6 @@
 {
   "partants": {},
   "newEngagements": {},
-  "statusUpdates": {
-    "le ham m.ps. 2 a. | 06/01/2027 | pau | pontacq | 1.600": {
-      "horse": "LE HAM M.PS. 2 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09",
-      "date": "06/01/2027",
-      "track": "PAU",
-      "race": "PONTACQ",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2027/P/dU1jTVFiemNmemRXRlRmNUVOMDBRdz09",
-      "cat": "(Classe 2)",
-      "dist": "1.600",
-      "statut": "F1-P/3054",
-      "oldStatut": "VA-P/3054"
-    },
-    "le ham m.ps. 2 a. | 08/01/2027 | deauville | caro | 1.900": {
-      "horse": "LE HAM M.PS. 2 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09",
-      "date": "08/01/2027",
-      "track": "DEAUVILLE",
-      "race": "CARO",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2027/P/SSszcCtvd1VmaFhPb0hNc0JScUtZUT09",
-      "cat": "(Classe 2)",
-      "dist": "1.900",
-      "statut": "VA-P/10",
-      "oldStatut": "-P/10"
-    }
-  },
-  "lastPosted": "2026-12-31T09:56:56.263Z"
+  "statusUpdates": {},
+  "lastPosted": "2026-12-31T11:56:04.074Z"
 }
