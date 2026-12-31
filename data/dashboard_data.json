@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-31T17:36:10.367Z",
+  "lastUpdate": "2026-12-31T17:41:19.005Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -21,7 +21,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "VA-P/10",
-      "lastUpdate": 1798735457899
+      "lastUpdate": 1798738860638
     },
     {
       "horse": "Le Ham M 2 A.",
@@ -31,7 +31,7 @@
       "distance": "1.600",
       "cat": "",
       "status": "F1-P/3054",
-      "lastUpdate": 1798735457899
+      "lastUpdate": 1798738860638
     },
     {
       "horse": "Coco Vanille F 3 A.",
@@ -41,7 +41,7 @@
       "distance": "1.900",
       "cat": "",
       "status": "ND-P/3",
-      "lastUpdate": 1798735457899
+      "lastUpdate": 1798738860638
     }
   ],
   "results": [
