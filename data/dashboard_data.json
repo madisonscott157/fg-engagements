@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2027-01-01T05:56:22.236Z",
+  "lastUpdate": "2027-01-01T06:01:48.587Z",
   "upcoming": [
     {
       "horse": "ECLIPSEOFTHEHEART IRE F.PS. 2 a.",
@@ -24,6 +24,16 @@
       "lastUpdate": 1798749993331
     },
     {
+      "horse": "Le Ham M 3 A.",
+      "date": "08/01/2027",
+      "track": "deauville",
+      "race": "caro",
+      "distance": "1.900",
+      "cat": "",
+      "status": "VA-P/10",
+      "lastUpdate": 1798783269049
+    },
+    {
       "horse": "Le Ham M 2 A.",
       "date": "06/01/2027",
       "track": "pau",
@@ -34,6 +44,16 @@
       "lastUpdate": 1798749993331
     },
     {
+      "horse": "Le Ham M 3 A.",
+      "date": "06/01/2027",
+      "track": "pau",
+      "race": "pontacq",
+      "distance": "1.600",
+      "cat": "",
+      "status": "F1-P/3054",
+      "lastUpdate": 1798783269049
+    },
+    {
       "horse": "Coco Vanille F 3 A.",
       "date": "02/01/2027",
       "track": "deauville",
@@ -42,6 +62,16 @@
       "cat": "",
       "status": "ND-P/3",
       "lastUpdate": 1798749993331
+    },
+    {
+      "horse": "Coco Vanille F 4 A.",
+      "date": "02/01/2027",
+      "track": "deauville",
+      "race": "port-mulberry",
+      "distance": "1.900",
+      "cat": "",
+      "status": "ND-P/3",
+      "lastUpdate": 1798783269049
     }
   ],
   "results": [
