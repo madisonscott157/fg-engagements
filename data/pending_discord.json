@@ -1,40 +1,6 @@
 {
   "partants": {},
-  "newEngagements": {
-    "coco vanille f.ps. 4 a. | 02/01/2027 | deauville | port-mulberry | 1.900": {
-      "horse": "COCO VANILLE F.PS. 4 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/T3dJNW9VSFBHbVVWSXN4NFk4bWpEZz09",
-      "date": "02/01/2027",
-      "track": "DEAUVILLE",
-      "race": "PORT-MULBERRY",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2027/P/d1IrOHd2ejJiVUlOWXUzamY5STl5UT09",
-      "cat": "(Classe 3)",
-      "dist": "1.900",
-      "statut": "ND-P/3"
-    },
-    "le ham m.ps. 3 a. | 06/01/2027 | pau | pontacq | 1.600": {
-      "horse": "LE HAM M.PS. 3 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09",
-      "date": "06/01/2027",
-      "track": "PAU",
-      "race": "PONTACQ",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2027/P/dU1jTVFiemNmemRXRlRmNUVOMDBRdz09",
-      "cat": "(Classe 2)",
-      "dist": "1.600",
-      "statut": "F1-P/3054"
-    },
-    "le ham m.ps. 3 a. | 08/01/2027 | deauville | caro | 1.900": {
-      "horse": "LE HAM M.PS. 3 a.",
-      "horseUrl": "https://www.france-galop.com/fr/cheval/ZjBSNXNLS1Z0T0xCV1hxUnByMnhKdz09",
-      "date": "08/01/2027",
-      "track": "DEAUVILLE",
-      "race": "CARO",
-      "raceUrl": "https://www.france-galop.com/fr/course/detail/2027/P/SSszcCtvd1VmaFhPb0hNc0JScUtZUT09",
-      "cat": "(Classe 2)",
-      "dist": "1.900",
-      "statut": "VA-P/10"
-    }
-  },
+  "newEngagements": {},
   "statusUpdates": {},
-  "lastPosted": "2026-12-31T11:56:04.074Z"
+  "lastPosted": "2027-01-01T09:51:34.252Z"
 }
